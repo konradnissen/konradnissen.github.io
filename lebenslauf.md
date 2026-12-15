@@ -5,7 +5,7 @@ permalink: /lebenslauf/
 ---
 
 <div class="prose">
-<p>Kurzer akademischer Werdegang. Ein PDF-Lebenslauf zum Download findest du unten.</p>
+<p>Kurzer Professional Experience. You can download my CV below.</p>
 </div>
 
 <!-- ANPASSEN: Trage hier deine echten Stationen ein. Jede Zeile ist ein
@@ -15,39 +15,47 @@ permalink: /lebenslauf/
 <h2>Akademische Positionen</h2>
 
 <div class="cv-row">
-  <div class="cv-date">seit 2024</div>
+  <div class="cv-date">since January 2026 </div>
   <div>
-    <p class="cv-title">[Positionsbezeichnung, z. B. Postdoktorand:in]</p>
-    <p class="cv-place">[Institut, Universität, Stadt]</p>
+    <p class="cv-title">[Research associate]</p>
+    <p class="cv-place">[Mercator Forum Democracy and Migration, Dresden University of Technology (MIDEM)]</p>
   </div>
 </div>
 
 <div class="cv-row">
-  <div class="cv-date">2020–2024</div>
+  <div class="cv-date">March 2024– December 2025</div>
   <div>
-    <p class="cv-title">Promotion in [Fachgebiet]</p>
-    <p class="cv-place">[Universität, Stadt] · Dissertation: „[Titel der Dissertation]"</p>
+    <p class="cv-title">Data Analyst</p>
+    <p class="cv-place">IMWF (now: Per Intelligence & Insights), Vienna & Leipzig </p>
+  </div>
+</div>
+
+<div class="cv-row">
+  <div class="cv-date">2018– 2023</div>
+  <div>
+    <p class="cv-title">Student Research Assistant and Tutor </p>
+    <p class="cv-place">Institute of Sociology, Leipzig University</p>
   </div>
 </div>
 
 </section>
 
 <section class="cv-section">
-<h2>Ausbildung</h2>
+<h2>Education</h2>
 
 <div class="cv-row">
-  <div class="cv-date">2018–2020</div>
+  <div class="cv-date">September 2023</div>
   <div>
-    <p class="cv-title">M.Sc. [Studiengang]</p>
-    <p class="cv-place">[Universität, Stadt]</p>
+    <p class="cv-title">M.A. Sociology</p>
+    <p class="cv-place">Leipzig University</p>
   </div>
 </div>
 
 <div class="cv-row">
-  <div class="cv-date">2015–2018</div>
+  <div class="cv-date">2020</div>
   <div>
-    <p class="cv-title">B.Sc. [Studiengang]</p>
-    <p class="cv-place">[Universität, Stadt]</p>
+    <p class="cv-title">B.A. Sociology</p>
+    <p class="cv-place">Leipzig University</p>
   </div>
 </div>
 
