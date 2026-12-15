@@ -12,13 +12,13 @@ permalink: /lebenslauf/
      .cv-row-Block. Kopiere einen Block, um weitere Einträge hinzuzufügen. -->
 
 <section class="cv-section">
-<h2>Akademische Positionen</h2>
+<h2>Work Experience</h2>
 
 <div class="cv-row">
   <div class="cv-date">since January 2026 </div>
   <div>
-    <p class="cv-title">[Research associate]</p>
-    <p class="cv-place">[Mercator Forum Democracy and Migration, Dresden University of Technology (MIDEM)]</p>
+    <p class="cv-title">Research associate</p>
+    <p class="cv-place">Mercator Forum Democracy and Migration, Dresden University of Technology (MIDEM)</p>
   </div>
 </div>
 
@@ -62,26 +62,13 @@ permalink: /lebenslauf/
 </section>
 
 <section class="cv-section">
-<h2>Stipendien &amp; Auszeichnungen</h2>
-
-<div class="cv-row">
-  <div class="cv-date">2023</div>
-  <div>
-    <p class="cv-title">[Name des Stipendiums oder Preises]</p>
-    <p class="cv-place">[Vergebende Institution]</p>
-  </div>
-</div>
-
-</section>
-
-<section class="cv-section">
 <h2>Lehre</h2>
 
 <div class="cv-row">
   <div class="cv-date">2022–2024</div>
   <div>
-    <p class="cv-title">[Name der Lehrveranstaltung]</p>
-    <p class="cv-place">[Universität] · [Bachelor/Master-Seminar]</p>
+    <p class="cv-title">Tutor, Methods of Empirical Research</p>
+    <p class="cv-place">Leipzig University · Introductory Course, Bachelor-level</p>
   </div>
 </div>
 
