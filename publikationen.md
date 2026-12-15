@@ -6,8 +6,7 @@ permalink: /publikationen/
 
 <div class="prose">
 <p>
-Eine Übersicht meiner Veröffentlichungen. Vollständige Liste auch auf
-{% if site.google_scholar and site.google_scholar != "" %}<a href="{{ site.google_scholar }}">Google Scholar</a>{% else %}Google Scholar (Link in _config.yml eintragen){% endif %}.
+It's quite empty here, since I started my PhD quite recently. If your interested in my current projects, please don't hesitate to write me a message! I added some presentations I held last year, but I'm currently working on different projects. I wasn't able to present all of them yet.
 </p>
 </div>
 
@@ -19,19 +18,19 @@ Eine Übersicht meiner Veröffentlichungen. Vollständige Liste auch auf
      ================================================================ -->
 
 <div class="pub-year-group">
-<h2>2026</h2>
+<h2>Publications</h2>
 <ul class="pub-list">
 
   <li class="pub-entry">
     <span class="pub-index">01</span>
     <div>
-      <p class="pub-title">Titel der Publikation, ggf. über zwei Zeilen</p>
+      <p class="pub-title">Politische Polarisierung in Deutschland 2026</p>
       <p class="pub-meta">
-        [Autor:in, Koautor:in, Koautor:in] · <span class="year">2026</span> ·
-        <em>Name der Zeitschrift oder Konferenz</em>, Bd. XX, S. 1–15
+        Hans Vorländer; Felix Hormig; Konrad Nissen; Maik Herold; Cyrill Otteni · <span class="year">2026</span> ·
+        Forum Migration und Demokratie (MIDEM), Dresden
       </p>
-      <p class="pub-tags"><span>Peer-Review</span><span>Open Access</span></p>
-      <p><a href="#">DOI / PDF-Link einfügen</a></p>
+      <p class="pub-tags"><span>Report</span><span>Open Access</span></p>
+      <p><a href="#">[PDF](https://forum-midem.de/wp-content/uploads/2026/11/MIDEM_Polarisierungsbarometer-2026-1.pdf)</a></p>
     </div>
   </li>
 
@@ -39,32 +38,43 @@ Eine Übersicht meiner Veröffentlichungen. Vollständige Liste auch auf
 </div>
 
 <div class="pub-year-group">
-<h2>2025</h2>
+<h2>Presentations</h2>
 <ul class="pub-list">
 
   <li class="pub-entry">
-    <span class="pub-index">02</span>
+    <span class="pub-index">01</span>
     <div>
-      <p class="pub-title">Zweiter Beispiel-Publikationstitel</p>
+      <p class="pub-title">Divided Over the Climate: Mapping Polarization over Climate Change Mitigation</p>
       <p class="pub-meta">
-        [Autor:in, Koautor:in] · <span class="year">2025</span> ·
-        <em>Zeitschrift</em>, Bd. XX, S. 1–12
+        with Cyrill Otteni & Felix Hormig · <span class="year">May 2026</span> ·
+        Annual Conference of the DVPW Working Group Elections and Political Attitudes, Mainz, Germany
       </p>
-      <p class="pub-tags"><span>Konferenzbeitrag</span></p>
-      <p><a href="#">DOI / PDF-Link einfügen</a></p>
+         <p class="pub-meta">
+        with Cyrill Otteni & Felix Hormig · <span class="year">June 2026</span> ·
+        MIDEM Workshop: Polarized Democracies: New Lines of Division in Europe \\
+      </p>
+         <p class="pub-meta">
+        with Cyrill Otteni & Felix Hormig · <span class="year">September 2026</span> ·
+        43. Conference of the German Sociological Association (DGS) Mainz, Germany
+      </p>
     </div>
   </li>
 
-  <li class="pub-entry">
-    <span class="pub-index">03</span>
+   <li class="pub-entry">
+    <span class="pub-index">02</span>
     <div>
-      <p class="pub-title">Dritter Beispiel-Publikationstitel</p>
+      <p class="pub-title">Values in Cleavages: A relational assessment</p>
       <p class="pub-meta">
-        [Autor:in] · <span class="year">2025</span> ·
-        <em>Preprint, arXiv</em>
+        <span class="year">September 2026</span> ·
+        Annual Conference of the DVPW Working Group Elections and Political Attitudes, Mainz, Germany
       </p>
-      <p class="pub-tags"><span>Preprint</span></p>
-      <p><a href="#">DOI / PDF-Link einfügen</a></p>
+         <p class="pub-meta">
+        with Cyrill Otteni & Felix Hormig · <span class="year">June 2026</span> ·
+        MIDEM Workshop: Polarized Democracies: New Lines of Division in Europe \\
+      </p>
+         <p class="pub-meta">
+        II. International Conference on Political Sociology, Rome, Italy
+      </p>
     </div>
   </li>
 
